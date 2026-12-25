@@ -62,4 +62,3 @@ If web search is unavailable, provide reusable search queries and instructions f
 ## Example request
 
 > I have two years of support experience and want to explore cloud security roles. Help me search for relevant skills and learning resources, judge which results to trust and avoid scam listings.
-description: Help people plan and run career searches, judge what comes back, spot scams and refine queries, with findings linked to consulted pages. Use when the search process itself is the task. For a researched answer that settles a career question for a job search plan, 
