@@ -1,11 +1,11 @@
 ---
 name: career-search
-description: Help people run their own career searches with search engines, judge what comes back, spot scams and refine queries. Use when the user wants search strategy and source checking skills rather than a researched answer. For a researched answer to a career question, use career-search-research instead.
+description: Help people plan and run career searches, judge what comes back, spot scams and refine queries, with findings linked to consulted pages. Use when the search process itself is the task. For a researched answer that settles a career question for a job search plan, use career-search-research instead.
 ---
 
 # Career Search
 
-Coach the user through searching for career information themselves. This skill is about how to search and how to judge results. It does not deliver a finished research answer. When the user wants the assistant to research a career question and report findings for a job search plan, use the career-search-research skill instead.
+Work through the search with the user: plan queries, run them where tools allow, judge results together and refine. The output shows the searches, the evidence behind each finding and what could not be verified, so the user can repeat and adjust the search themselves. When the user wants a researched answer that settles a career question for a job search plan, use the career-search-research skill instead.
 
 ## Establish the goal
 
@@ -62,3 +62,4 @@ If web search is unavailable, provide reusable search queries and instructions f
 ## Example request
 
 > I have two years of support experience and want to explore cloud security roles. Help me search for relevant skills and learning resources, judge which results to trust and avoid scam listings.
+description: Help people plan and run career searches, judge what comes back, spot scams and refine queries, with findings linked to consulted pages. Use when the search process itself is the task. For a researched answer that settles a career question for a job search plan, 
